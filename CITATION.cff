@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the associated article below."
+title: "Forging Better Axes: Replication Package"
+authors:
+  - family-names: Boutyline
+    given-names: Andrei
+  - family-names: Johnston
+    given-names: Elle
+preferred-citation:
+  type: article
+  title: "Forging Better Axes: Evaluating and Improving the Reliability of Semantic Dimensions in Word Embeddings"
+  authors:
+    - family-names: Boutyline
+      given-names: Andrei
+    - family-names: Johnston
+      given-names: Elle
+  journal: "Sociological Methods and Research"
+  year: 2026
